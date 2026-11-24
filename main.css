@@ -64,7 +64,18 @@ nav a:hover {
     margin: 0;
     text-align: center;
 }
-
+.book-grid figcaption{
+    margin-top: 0.5rem;
+    font-size: 1rem;
+}
+.book-grid h3{
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+}
+.book-grid p {
+    font-size: 0.9rem;
+    color: #555;
+}
 .book-grid img {
     width: 100%;
     max-width: 200px;
@@ -80,4 +91,46 @@ footer{
     align-items: center;
     gap: 1rem;
     padding: 1rem;
+}
+
+@media (max-width: 480px) {
+  header {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  nav a {
+    padding: 0.5rem 1rem;
+  }
+
+  .Trending-books{
+    padding: 1rem;
+  }
+  .highest-rated-books {
+    padding: 1rem;
+  }
+  .Trending-books h2{
+    font-size: 1.2rem;
+  }
+  .highest-rated-books h2 {
+    font-size: 1.2rem;
+  }
+  .book-grid {
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+  }
+  .book-grid img {
+    max-width: 150px;
+    height: 150px;
+  }
+  footer {
+    flex-direction: column;
+    text-align: center;
+  }
+
 }
